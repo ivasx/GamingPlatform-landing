@@ -48,11 +48,23 @@ header .logo {
 
 header nav {
     float: right;
-    width: 50px;
+    width: 50%;
 }
 
 header nav ul {
     list-style: none;
     display: flex;
     justify-content: space-between;
+}
+
+header nav ul li {
+    display:  inline-block;
+}
+
+header nav ul li a {
+    color: white;
+}
+
+header nav ul li:not(.active):not(.btn) a:hover {
+    border-bottom: 2px solid #DC7000;
 }
