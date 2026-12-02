@@ -69,3 +69,14 @@ header nav ul li:not(.active):not(.btn) a:hover {
     border-bottom: 2px solid #DC7000;
 }
 
+header nav ul li.btn {
+    color: #FA9021;
+    padding: 9px 17px;
+    border-radius: 5px;
+    transition: all 100ms ease;
+}
+
+header nav ul li.btn:hover {
+    background: #ffffff;
+    color: black;
+}
