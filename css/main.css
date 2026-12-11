@@ -95,3 +95,13 @@ header nav ul li.btn a:hover {
 .hero {
     padding-bottom: 100px;
 }
+
+.hero--info {
+    width: 530px;
+    padding-top: 70px;
+}
+
+.hero--info h2 {
+    font-weight: bold;
+    font-size: 40px;
+}
