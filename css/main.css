@@ -65,7 +65,7 @@ header nav ul li a {
     color: white;
 }
 
-header nav ul li:active::after {
+header nav ul li.active::after {
     content: '';
     display: block;
     width: 40px;
@@ -88,7 +88,7 @@ header nav ul li.btn {
     transition: all 100ms ease;
 }
 
-header nav ul li.btn a:hover {
+header nav ul li.btn:hover {
    background: #a02604;
 }
 
@@ -102,6 +102,12 @@ header nav ul li.btn a:hover {
 }
 
 .hero--info h2 {
+    color: #FA9021;
     font-weight: bold;
-    font-size: 40px;
+    font-size: 20px;
+}
+
+.hero--info h1 {
+    font-weight: bold;
+    font-size: 50px;
 }
