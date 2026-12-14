@@ -27,7 +27,7 @@ img {
 }
 
 .wrapper {
-    background: linear-gradient(180deg,rgba(0, 0, 0, 1) 0%, rgb(74, 40, 0) 100%);
+    background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgb(74, 40, 0) 100%);
     width: 100%;
 }
 
@@ -58,7 +58,7 @@ header nav ul {
 }
 
 header nav ul li {
-    display:  inline-block;
+    display: inline-block;
 }
 
 header nav ul li a {
@@ -89,7 +89,7 @@ header nav ul li.btn {
 }
 
 header nav ul li.btn:hover {
-   background: #a02604;
+    background: #a02604;
 }
 
 .hero {
