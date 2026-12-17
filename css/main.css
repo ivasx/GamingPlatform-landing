@@ -55,6 +55,8 @@ header nav ul {
     list-style: none;
     display: flex;
     justify-content: space-between;
+    z-index: 2;
+    position: relative;
 }
 
 header nav ul li {
@@ -94,6 +96,8 @@ header nav ul li.btn:hover {
 
 .hero {
     padding-bottom: 100px;
+    position: relative;
+    z-index: 1;
 }
 
 .hero--info {
@@ -129,4 +133,10 @@ header nav ul li.btn:hover {
 .hero--info .btn:hover {
     cursor: pointer;
     transform:  scale(1.1);
+}
+
+.hero img {
+    position: absolute;
+    top: -150px;
+    left: 45%;
 }
